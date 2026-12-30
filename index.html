@@ -15,14 +15,14 @@
       <form class="search-form" role="search">
         <label for="city-input">City name</label>
         <div class="search-row">
-          <input type="text" id="city-input" name="city" placeholder="e.g. Mumbai" autocomplete="off" required>
+          <input type="text" id="city-input" name="city" placeholder="e.g. Bangalore" autocomplete="off" required>
           <button type="submit">Search</button>
         </div>
       </form>
     </header>
      <section class="current-card" aria-labelledby="current-city">
       <div>
-        <h2 id="current-city" class="current-city">Mumbai</h2>
+        <h2 id="current-city" class="current-city">Chennai</h2>
         <p class="current-condition">Sunny</p>
         <p class="current-temp">31°C</p>
       </div>
@@ -32,7 +32,46 @@
         <div><dt>Humidity</dt><dd class="current-humidity">68%</dd></div>
       </dl>
     </section>
-
-  </main>
+    <section aria-labelledby="forecast-heading">
+      <h2 id="forecast-heading">7-day forecast</h2>
+      <ul class="forecast-row">
+          <li class="forecast-card">
+            <h3 class="forecast-day">Mon</h3>
+            <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">33°</span> <span class="temp-min" aria-label="Low">25°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Tue</h3>
+            <span class="forecast-icon" role="img" aria-label="Partly cloudy">⛅</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">32°</span> <span class="temp-min" aria-label="Low">25°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Wed</h3>
+            <span class="forecast-icon" role="img" aria-label="Cloudy">☁️</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">30°</span> <span class="temp-min" aria-label="Low">24°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Thu</h3>
+            <span class="forecast-icon" role="img" aria-label="Rain">🌧️</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">28°</span> <span class="temp-min" aria-label="Low">23°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Fri</h3>
+            <span class="forecast-icon" role="img" aria-label="Thunderstorms">⛈️</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">27°</span> <span class="temp-min" aria-label="Low">23°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Sat</h3>
+            <span class="forecast-icon" role="img" aria-label="Partly cloudy">⛅</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">30°</span> <span class="temp-min" aria-label="Low">24°</span></p>
+          </li>
+          <li class="forecast-card">
+            <h3 class="forecast-day">Sun</h3>
+            <span class="forecast-icon" role="img" aria-label="Sunny">☀️</span>
+            <p class="forecast-temps"><span class="temp-max" aria-label="High">32°</span> <span class="temp-min" aria-label="Low">24°</span></p>
+          </li>
+      </ul>
+    </section>
+ </main>
 </body>
 </html>
